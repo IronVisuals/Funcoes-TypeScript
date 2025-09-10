@@ -1,0 +1,41 @@
+{
+  "name": "meus-exercicios-ts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "dev:ex01": "ts-node exercicio01/index.ts",
+    "start:ex01": "node dist/exercicio01/index.js",
+    "dev:ex02": "ts-node exercicio02/index.ts",
+    "start:ex02": "node dist/exercicio02/index.js",
+    "dev:ex03": "ts-node exercicio03/index.ts",
+    "start:ex03": "node dist/exercicio03/index.js",
+    "dev:ex04": "ts-node exercicio04/index.ts",
+    "start:ex04": "node dist/exercicio04/index.js",
+    "dev:ex05": "ts-node exercicio05/index.ts",
+    "start:ex05": "node dist/exercicio05/index.js",
+    "dev:ex06": "ts-node exercicio06/index.ts",
+    "start:ex06": "node dist/exercicio06/index.js",
+    "dev:ex07": "ts-node exercicio07/index.ts",
+    "start:ex07": "node dist/exercicio07/index.js",
+    "dev:ex08": "ts-node exercicio08/index.ts",
+    "start:ex08": "node dist/exercicio08/index.js",
+    "dev:ex09": "ts-node exercicio09/index.ts",
+    "start:ex09": "node dist/exercicio09/index.js",
+    "dev:ex10": "ts-node exercicio10/index.ts",
+    "start:ex10": "node dist/exercicio10/index.js",
+    "dev:ex11": "ts-node exercicio11/index.ts",
+    "start:ex11": "node dist/exercicio11/index.js",
+    "dev:ex12": "ts-node exercicio12/index.ts",
+    "start:ex12": "node dist/exercicio12/index.js",
+    "dev:ex13": "ts-node exercicio13/index.ts",
+    "start:ex13": "node dist/exercicio13/index.js",
+    "dev:ex14": "ts-node exercicio14/index.ts",
+    "start:ex14": "node dist/exercicio14/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2"
+  }
+}
